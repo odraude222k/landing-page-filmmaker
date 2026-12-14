@@ -1,9 +1,17 @@
+import aboutPhoto from '../assets/taciana-about.jpeg';
+
 export default function About() {
   return (
-    <section className="grid grid-cols-1 lg:grid-cols-2 min-h-[70vh]" id="about">
-      <div className="hidden lg:block relative bg-brand-cream overflow-hidden">
-        <img src="https://images.unsplash.com/photo-1581093458791-9d15482442f6?w=800&q=80&auto=format" alt="Taciana filmando" className="w-full h-full object-cover grayscale-[30%] mix-blend-multiply opacity-70" />
-        <span className="absolute top-14 right-10 font-thin text-[120px] font-extralight text-brand-black opacity-5 leading-none">02</span>
+    <section className="grid grid-cols-1 lg:grid-cols-[min(50%,46.6375vh,1066px)_minmax(0,1fr)] min-h-[70vh]" id="about">
+      <div className="mx-auto w-full max-w-md self-center lg:max-w-none">
+        <img
+          src={aboutPhoto}
+          alt="Retrato de Taciana Ferreira sentada com uma câmera na mão"
+          width={1066}
+          height={1600}
+          loading="lazy"
+          className="block h-auto w-full"
+        />
       </div>
       
       <div className="p-10 lg:p-20 flex flex-col justify-center gap-8 bg-brand-offwhite">
