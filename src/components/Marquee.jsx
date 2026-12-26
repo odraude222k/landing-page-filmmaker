@@ -1,6 +1,6 @@
 export default function Marquee() {
   const items = [
-    "Documentário", "Publicidade", "Videoclipe", "Curta-metragem", "Branding audiovisual"
+    "Filmagem", "Publicidade", "Videoclipe", "Fotografia", "Storymaker"
   ];
 
   return (
