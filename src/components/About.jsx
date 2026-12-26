@@ -18,11 +18,11 @@ export default function About() {
         <p className="font-mono text-[10px] tracking-[0.2em] uppercase text-brand-mid flex items-center gap-3 before:content-[''] before:block before:w-6 before:h-[1px] before:bg-brand-mid reveal">Sobre</p>
         
         <h2 className="font-display text-[clamp(40px,4vw,64px)] font-light leading-[1.1] tracking-[-0.01em] reveal reveal-delay-1">
-          Cinema como<br/><em className="italic font-light">forma de pensar</em>
+          Autenticidade como<br/><em className="italic font-light">forma de pensar</em>
         </h2>
         
         <p className="text-[17px] leading-[1.8] text-brand-mid font-light reveal reveal-delay-2">
-          Acredito que o audiovisual é uma das linguagens mais poderosas para contar histórias com verdade. Com base no Brasil, combino técnica apurada com sensibilidade para criar imagens que ficam na memória.
+          Produção audiovisual pensada em transmitir sua essência real e verdadeira. Fazendo da sua personalidade e sua vivência seus maiores aliados
         </p>
 
         {/*
